@@ -1,1 +1,5 @@
-Welcome to the Poc wiki!
+The POC wiki home page
+
+`static string x = "something"`
+
+
